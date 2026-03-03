@@ -1,0 +1,108 @@
+<style>
+
+body{
+    background: linear-gradient(160deg,#0f172a,#111827,#0f172a);
+    font-family:"Segoe UI",Tahoma;
+    color:#fff;
+}
+
+.overlay{
+    min-height:100vh;
+    padding:50px;
+}
+
+/* الصندوق الرئيسي */
+.glass{
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(20px);
+    border-radius:30px;
+    padding:40px;
+    border:1px solid rgba(255,255,255,0.08);
+    box-shadow:0 30px 80px rgba(0,0,0,.55);
+}
+
+/* كروت الإحصائيات */
+.card-box{
+    border-radius:26px;
+    padding:35px;
+    text-align:center;
+    background: linear-gradient(145deg,#1e293b,#0f172a);
+    box-shadow:
+        0 15px 35px rgba(0,0,0,.6),
+        inset 0 1px 0 rgba(255,255,255,.05);
+    transition:.4s ease;
+    border:1px solid rgba(255,255,255,.06);
+}
+
+.card-box:hover{
+    transform:translateY(-10px);
+    box-shadow:
+        0 25px 60px rgba(0,0,0,.8),
+        0 0 20px rgba(59,130,246,.4);
+}
+
+.card-box h2{
+    font-size:48px;
+    font-weight:900;
+    margin-bottom:10px;
+    background: linear-gradient(90deg,#3b82f6,#60a5fa);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.card-box span{
+    font-size:17px;
+    opacity:.8;
+}
+
+/* الأزرار */
+.btn-glass{
+    border-radius:18px;
+    padding:18px;
+    font-size:16px;
+    font-weight:600;
+    text-decoration:none;
+    display:block;
+    transition:.3s;
+    background: linear-gradient(135deg,#2563eb,#1e40af);
+    color:#fff;
+    box-shadow:0 10px 30px rgba(37,99,235,.4);
+    border:none;
+}
+
+.btn-glass:hover{
+    transform:translateY(-6px) scale(1.02);
+    box-shadow:0 20px 45px rgba(37,99,235,.6);
+    background: linear-gradient(135deg,#1e40af,#1e3a8a);
+}
+
+/* تنبيهات محسنة */
+.alert{
+    border-radius:22px;
+    padding:25px;
+    background: linear-gradient(145deg,#1e293b,#111827);
+    border:1px solid rgba(255,255,255,.05);
+    box-shadow:0 15px 40px rgba(0,0,0,.6);
+    color:#fff;
+}
+
+.alert-info{
+    border-left:5px solid #3b82f6;
+}
+
+.alert-warning{
+    border-left:5px solid #f59e0b;
+}
+
+/* العناوين */
+h3{
+    font-weight:800;
+    font-size:28px;
+}
+
+h5{
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+</style>
